@@ -1,0 +1,110 @@
+# Homestead: a warm, modern Home Assistant theme with dark and light modes.
+# https://github.com/itsasolid4fromme/homestead-theme
+Homestead:
+  # ---- shape & type (both modes) ----
+  ha-card-border-radius: "22px"
+  ha-card-border-width: "1px"
+  ha-badge-border-radius: "16px"
+  ha-tile-border-radius: "18px"
+  mush-card-primary-font-size: "15px"
+  mush-card-secondary-font-size: "12px"
+  mush-chip-border-radius: "14px"
+  mush-chip-height: "38px"
+  mush-icon-border-radius: "14px"
+  mush-control-border-radius: "14px"
+  mush-spacing: "14px"
+  ha-section-title-font-size: "20px"
+
+  modes:
+    dark:
+      primary-color: "#f5a524"
+      rgb-primary-color: "245, 165, 36"
+      dark-primary-color: "#d98c0f"
+      light-primary-color: "#ffd38a"
+      text-primary-color: "#1a1206"
+      accent-color: "#2dd4bf"
+      rgb-accent-color: "45, 212, 191"
+
+      primary-background-color: "#0e1320"
+      secondary-background-color: "#151b2b"
+      lovelace-background: >-
+        radial-gradient(1100px 620px at 8% -12%, rgba(245, 165, 36, 0.16), transparent 62%),
+        radial-gradient(900px 700px at 108% 112%, rgba(45, 212, 191, 0.13), transparent 60%),
+        radial-gradient(700px 500px at 70% 30%, rgba(99, 102, 241, 0.07), transparent 65%),
+        #0e1320
+      view-background: "transparent"
+
+      card-background-color: "#172033"
+      ha-card-background: "rgba(23, 32, 51, 0.72)"
+      ha-card-border-color: "rgba(255, 255, 255, 0.07)"
+      ha-card-box-shadow: "0 12px 32px -14px rgba(0, 0, 0, 0.6)"
+      ha-dialog-surface-background: "#172033"
+      mdc-theme-surface: "#172033"
+      input-fill-color: "rgba(255, 255, 255, 0.05)"
+      input-disabled-fill-color: "rgba(255, 255, 255, 0.03)"
+
+      primary-text-color: "#e8ecf3"
+      secondary-text-color: "#93a0b4"
+      disabled-text-color: "#5b6577"
+      divider-color: "rgba(255, 255, 255, 0.08)"
+      state-icon-color: "#a7b2c4"
+      paper-item-icon-color: "#a7b2c4"
+
+      app-header-background-color: "#0e1320"
+      app-header-text-color: "#e8ecf3"
+      app-header-border-bottom: "1px solid rgba(255, 255, 255, 0.06)"
+      sidebar-background-color: "#0b101b"
+      sidebar-text-color: "#a7b2c4"
+      sidebar-icon-color: "#7d889b"
+      sidebar-selected-text-color: "#f5a524"
+      sidebar-selected-icon-color: "#f5a524"
+      sidebar-menu-button-text-color: "#e8ecf3"
+
+      mush-chip-background: "rgba(255, 255, 255, 0.06)"
+      mush-rgb-state-entity: "245, 165, 36"
+      code-editor-background-color: "#111827"
+
+    light:
+      primary-color: "#c25e00"
+      rgb-primary-color: "194, 94, 0"
+      dark-primary-color: "#9a4a00"
+      light-primary-color: "#ffd9a8"
+      text-primary-color: "#ffffff"
+      accent-color: "#0f9488"
+      rgb-accent-color: "15, 148, 136"
+
+      primary-background-color: "#f5f2ed"
+      secondary-background-color: "#ece7df"
+      lovelace-background: >-
+        radial-gradient(1100px 620px at 4% -12%, rgba(245, 165, 36, 0.20), transparent 62%),
+        radial-gradient(900px 700px at 108% 112%, rgba(45, 212, 191, 0.16), transparent 60%),
+        #f5f2ed
+      view-background: "transparent"
+
+      card-background-color: "#ffffff"
+      ha-card-background: "rgba(255, 255, 255, 0.82)"
+      ha-card-border-color: "rgba(28, 34, 48, 0.06)"
+      ha-card-box-shadow: "0 12px 30px -16px rgba(80, 55, 20, 0.28)"
+      ha-dialog-surface-background: "#ffffff"
+      mdc-theme-surface: "#ffffff"
+      input-fill-color: "rgba(28, 34, 48, 0.04)"
+
+      primary-text-color: "#1c2230"
+      secondary-text-color: "#667085"
+      disabled-text-color: "#a0a7b4"
+      divider-color: "rgba(28, 34, 48, 0.08)"
+      state-icon-color: "#5b6577"
+      paper-item-icon-color: "#5b6577"
+
+      app-header-background-color: "#f5f2ed"
+      app-header-text-color: "#1c2230"
+      app-header-border-bottom: "1px solid rgba(28, 34, 48, 0.06)"
+      sidebar-background-color: "#efeae2"
+      sidebar-text-color: "#475467"
+      sidebar-icon-color: "#667085"
+      sidebar-selected-text-color: "#c25e00"
+      sidebar-selected-icon-color: "#c25e00"
+      sidebar-menu-button-text-color: "#1c2230"
+
+      mush-chip-background: "rgba(255, 255, 255, 0.8)"
+      mush-rgb-state-entity: "194, 94, 0"
